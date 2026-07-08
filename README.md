@@ -170,7 +170,7 @@ Los recursos de mejora deberían enfocarse en la transición entre la pantalla p
 
 ### 📅 Eventos por fecha
 
-<img src="./images3/Eventos_por_fecha.png" width="800">
+<img src="./images2/Eventos_por_fecha.png" width="800">
 
 </div>
 
